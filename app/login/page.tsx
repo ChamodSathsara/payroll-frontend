@@ -310,6 +310,7 @@ export default function LoginPage() {
                   <p className="text-xs text-slate-500">
                     🔒 Gestetner of Ceylon PLC — Payroll System (LKR)
                   </p>
+                  {/* Test */}
                 </div>
               </div>
             </div>
