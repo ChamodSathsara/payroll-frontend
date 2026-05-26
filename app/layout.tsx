@@ -4,7 +4,7 @@ import { AuthProvider } from '@/lib/auth-context';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'PayrollPro — HR Management System',
+  title: 'PayrollPro - HR Management System',
   description: 'Sri Lanka Payroll & HR Management',
 };
 

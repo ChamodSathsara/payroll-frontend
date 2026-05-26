@@ -7,10 +7,10 @@ import toast from "react-hot-toast";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
+import Image from "next/image";
 import {
   Eye,
   EyeOff,
-  Building2,
   Lock,
   User,
   Shield,
@@ -101,12 +101,12 @@ export default function LoginPage() {
           className="hidden lg:flex lg:w-1/2 xl:w-3/5 relative overflow-hidden"
           style={{ background: "hsl(var(--sidebar))" }}
         >
-          {/* Decorative rings - matching original design */}
+          {/* Decorative rings */}
           <div className="absolute top-[-200px] right-[-200px] w-[600px] h-[600px] rounded-full border border-amber-500/10 pointer-events-none" />
           <div className="absolute top-[-100px] right-[-100px] w-[400px] h-[400px] rounded-full border border-amber-500/5 pointer-events-none" />
           <div className="absolute bottom-[-150px] left-[-150px] w-[500px] h-[500px] rounded-full border border-white/5 pointer-events-none" />
 
-          {/* Grid texture - matching original */}
+          {/* Grid texture */}
           <div
             className="absolute inset-0 opacity-[0.03] pointer-events-none"
             style={{
@@ -116,23 +116,8 @@ export default function LoginPage() {
             }}
           />
 
-          {/* Content Container with proper spacing */}
+          {/* Content Container */}
           <div className="relative z-10 flex flex-col justify-between p-12 xl:p-16 w-full h-full">
-            {/* Logo & Brand */}
-            {/* <div className="animate-slideInLeft">
-              <div className="flex items-center gap-3 mb-2">
-                <div className="w-14 h-14 rounded-2xl bg-amber-500/20 border border-amber-500/40 flex items-center justify-center shadow-lg">
-                  <Building2 className="w-7 h-7 text-amber-400" />
-                </div>
-                <div>
-                  <h1 className="brand-font text-3xl font-semibold text-white">
-                    PayrollPro
-                  </h1>
-                  <p className="text-white/60 text-sm">Sri Lanka Edition</p>
-                </div>
-              </div>
-            </div> */}
-
             {/* Main Content - Centered */}
             <div
               className="flex-1 flex flex-col justify-center max-w-xl animate-slideInLeft"
@@ -200,33 +185,22 @@ export default function LoginPage() {
                 </div>
               </div>
             </div>
-
-            {/* Footer */}
-            {/* <div
-              className="text-white/40 text-sm animate-slideInLeft"
-              style={{ animationDelay: "0.4s" }}
-            >
-              <p>Trusted by 500+ companies across Sri Lanka</p>
-            </div> */}
           </div>
         </div>
 
         {/* RIGHT SIDE - Login Form */}
         <div className="w-full lg:w-1/2 xl:w-2/5 bg-white flex items-center justify-center p-8 lg:p-12 overflow-y-auto">
           <div className="w-full max-w-md animate-slideInRight">
-            {/* Mobile Logo */}
-            <div className="lg:hidden flex items-center gap-3 mb-8">
-              <div className="w-14 h-14 rounded-2xl bg-amber-500/20 border border-amber-500/40 flex items-center justify-center shadow-lg">
-                <Building2 className="w-7 h-7 text-amber-400" />
-              </div>
-              <div>
-                <h1 className="brand-font text-2xl font-semibold text-slate-800">
-                  PayrollPro
-                </h1>
-                <p className="text-slate-500 text-sm">
-                  HR & Payroll Management
-                </p>
-              </div>
+            {/* Logo - always visible on right side */}
+            <div className="flex items-center justify-center mb-8">
+              <Image
+                src="/logo.jpg"
+                alt="Gestetner of Ceylon PLC"
+                width={200}
+                height={80}
+                className="object-contain h-16 w-auto"
+                priority
+              />
             </div>
 
             {/* Form Header */}
@@ -334,7 +308,7 @@ export default function LoginPage() {
                     Secure Connection
                   </p>
                   <p className="text-xs text-slate-500">
-                    🔒 Sri Lanka Payroll System (LKR)
+                    🔒 Gestetner of Ceylon PLC — Payroll System (LKR)
                   </p>
                 </div>
               </div>
@@ -343,7 +317,7 @@ export default function LoginPage() {
             {/* Footer */}
             <div className="mt-6 text-center">
               <p className="text-xs text-slate-400">
-                © 2024 PayrollPro. All rights reserved.
+                © 2024 Gestetner of Ceylon PLC. All rights reserved.
               </p>
             </div>
           </div>
