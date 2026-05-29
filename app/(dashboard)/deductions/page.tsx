@@ -756,11 +756,20 @@ export default function DeductionsPage() {
               <Label>Value (LKR)</Label>
               <Input
                 type="number"
+                min="0"
                 placeholder="0.00"
                 value={dedForm.Value}
-                onChange={(e) =>
-                  setDedForm((p) => ({ ...p, Value: e.target.value }))
-                }
+                onKeyDown={(e) => {
+                  if (e.key === "-" || e.key === "e") {
+                    e.preventDefault();
+                  }
+                }}
+                onChange={(e) => {
+                  const value = e.target.value;
+                  if (value === "" || Number(value) >= 0) {
+                    setDedForm((p) => ({ ...p, Value: value }));
+                  }
+                }}
               />
             </div>
 
