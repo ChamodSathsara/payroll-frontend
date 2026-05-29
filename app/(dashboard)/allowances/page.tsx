@@ -658,11 +658,20 @@ export default function AllowancesPage() {
               <Label>Value (LKR)</Label>
               <Input
                 type="number"
+                min="0"
                 placeholder="0.00"
                 value={allowForm.Value}
-                onChange={(e) =>
-                  setAllowForm((p) => ({ ...p, Value: e.target.value }))
-                }
+                onKeyDown={(e) => {
+                  if (e.key === "-" || e.key === "e") {
+                    e.preventDefault();
+                  }
+                }}
+                onChange={(e) => {
+                  const value = e.target.value;
+                  if (Number(value) >= 0 || value === "") {
+                    setAllowForm((p) => ({ ...p, Value: value }));
+                  }
+                }}
               />
             </div>
           </div>
